@@ -1,0 +1,14 @@
+{
+  "name": "beta.ayvo-home.eu",
+  "files": {
+    "/": "beta.html",
+    "/beta": "beta.html",
+    "/apple-touch-icon.png": "assets/apple-touch-icon.png",
+    "/favicon.png": "assets/ayvo.png",
+    "/app.css": "app.css",
+    "/beta.js": "beta.js",
+    "/logo.png": "assets/mark.png",
+    "/figtree.woff2": "assets/figtree.woff2",
+    "/ayvo-standard.woff2": "assets/ayvo-standard.woff2"
+  }
+}
